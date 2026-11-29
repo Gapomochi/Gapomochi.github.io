@@ -401,12 +401,3 @@ body.colorscheme-light .content p {
 }
 
 
-a {
-  text-decoration: none;
-  box-shadow: inset 0 -0.3em 0 #c8f7dc;
-  transition: box-shadow 0.2s ease;
-}
-
-a:hover {
-  box-shadow: inset 0 -1em 0 #c8f7dc;
-}
