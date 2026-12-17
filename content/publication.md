@@ -12,6 +12,8 @@ draft: false
 
 **T. Zhao**, D. Zahrieh, and G. K. D. Zamba (2026). What Are the Optimal Utilities in Q-TWiST? A New Patient-Centered Quality-Adjusted Survival Metric Framework for Comparative Treatment Benefit.
 
+**T. Zhao**, D. Zahrieh, and G. K. D. Zamba (2026). Quality-adjusted Time Without Symptoms or Toxicity (Q-TWiST) Analysis of CALGB (Alliance) 100104.
+
 ## Peer-reviewed Publications {#publication-published}
 
 E. M. Voigt, A. L. Isaacson, M. R. Leidinger, J. A. Goeken, Q. Hanigan, D. F. Guo, R. M. Gasser, M. Eadie, I. Babor, B. W. Darbro, W. Paradee, K. Rahmouni, **T. Zhao**, P. Breheny, E. Lee, M. Kim, D. K. Meyerholz, M. Milhem, R. D. Dodd, and D. E. Quelle (2026). Development of a Cre-inducible Rabl6a transgenic mouse model that enhances sarcoma growth in vivo. *Cancers*, 18(14), 2230.  

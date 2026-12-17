@@ -9,5 +9,5 @@ I am a PhD student in [Biostatistics](https://www.public-health.uiowa.edu/biosta
 
 My undergraduate major was Financial Engineering (within the field of Economics), and I previously worked as a quantitative researcher, focusing on high-frequency trading using methods such as stochastic analysis and reinforcement learning. Over time, I realized that I was more interested in applying statistical methods to address biomedical problems.
 
-My current research interests include Clinical Trials (dose selection/optimization, seamless designs), Bayesian Methods (Bayesian adaptive designs, Bayesian borrowing), and Causal Inference (indirect comparisons, [covariate adjustment](https://carswg.github.io/), [surrogate endpoint validation](https://www.surrogatemarkers.com/methods), causal estimands and intercurrent events).
+My current research interests include Survival Analysis (Quality-Adjusted Survival Analysis, intercurrent events), Clinical Trials (dose selection, seamless designs), Bayesian Methods (Bayesian adaptive designs, Bayesian dynamic borrowing), and Causal Inference ([covariate adjustment](https://carswg.github.io/), [surrogate endpoint validation](https://www.surrogatemarkers.com/methods)).
 
