@@ -1,10 +1,42 @@
 <footer class="footer">
-  <section class="container">
-    ©
-    {{ if (and .Site.Params.since (lt .Site.Params.since now.Year)) }}
-      {{ .Site.Params.since }} -
+
+  <!-- Section 1: Social icons -->
+  <div class="footer-social">
+    {{ range sort .Site.Params.footer_social "weight" }}
+      <a href="{{ .url }}"
+         aria-label="{{ .name }}"
+         title="{{ .name }}">
+        <i class="{{ .icon }}" aria-hidden="true"></i>
+      </a>
     {{ end }}
-    {{ now.Year }}
-    {{ with .Site.Params.author }} {{ . }} {{ end }}
-  </section>
+  </div>
+
+  <!-- Section 2: Email -->
+  <div class="footer-contact">
+    <strong>Email</strong>
+    <a href="mailto:tian-zhao@uiowa.edu">
+      tian-zhao@uiowa.edu
+    </a>
+  </div>
+
+  <!-- Section 3: Address and copyright -->
+  <div class="footer-address">
+
+    <strong>Department of Biostatistics</strong>
+    <div>College of Public Health</div>
+    <div>The University of Iowa</div>
+    <div>145 N. Riverside Drive</div>
+    <div>Iowa City, IA 52242, USA</div>
+
+    <div class="footer-copyright">
+      ©
+      {{ if (and .Site.Params.since (lt .Site.Params.since now.Year)) }}
+        {{ .Site.Params.since }} -
+      {{ end }}
+      {{ now.Year }}
+      {{ with .Site.Params.author }} {{ . }} {{ end }}
+    </div>
+
+  </div>
+
 </footer>

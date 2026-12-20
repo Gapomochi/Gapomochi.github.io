@@ -340,24 +340,107 @@ body.colorscheme-light #自己紹介 {
   color: var(--teal);
 }
 
-
 /* ========================================
    11. Footer
 ======================================== */
 
 body.colorscheme-light .footer {
-  background: #ffffff;
-  color: #777777;
-  font-size: 13px;
-  font-weight: 300;
-  line-height: 1.6;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+  text-align: center;
+  font-family: var(--font-reading);
+  font-weight: 400;
+  line-height: 1.8;
   letter-spacing: 0.04em;
 }
 
-body.colorscheme-light .footer a {
+/* Section 1: Social icons */
+
+body.colorscheme-light .footer-social {
+  background: #56999a;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+body.colorscheme-light .footer-social a {
+  color: #ffffff;
+  font-size: 24px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+body.colorscheme-light .footer-social a:hover {
+  color: #ffffff;
+  opacity: 0.65;
+}
+
+
+/* Section 2: Email */
+
+body.colorscheme-light .footer-contact {
+  background: #407e80;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+}
+
+body.colorscheme-light .footer-contact a {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+body.colorscheme-light .footer-contact a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+
+/* Section 3: Address */
+
+body.colorscheme-light .footer-address {
+  background: #35696b;
+  padding: 60px 20px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* Copyright */
+
+body.colorscheme-light .footer-copyright {
+  margin-top: 30px;
   font-size: 13px;
   font-weight: 300;
+  color: #ffffff;
 }
+
+
+/* Mobile footer */
+
+@media (max-width: 768px) {
+
+  body.colorscheme-light .footer-social,
+  body.colorscheme-light .footer-contact,
+  body.colorscheme-light .footer-address {
+    padding: 35px 15px;
+  }
+
+  body.colorscheme-light .footer-social {
+    gap: 18px;
+  }
+}
+
 
 
 /* ========================================
@@ -398,6 +481,26 @@ body.colorscheme-light .content article p,
 body.colorscheme-light .content p {
   text-align: left !important;
   word-spacing: normal !important;
+}
+
+
+/* ========================================
+   14. Full-screen Page Layout
+======================================== */
+
+/* All pages */
+
+body.colorscheme-light .wrapper > .content {
+  min-height: calc(100vh - 6rem);
+  min-height: calc(100svh - 6rem);
+  flex: 0 0 auto;
+}
+
+/* Homepage */
+
+body.colorscheme-light .content:has(.centered .about) {
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 

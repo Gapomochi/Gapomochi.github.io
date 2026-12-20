@@ -1,4 +1,3 @@
-
 baseURL = "https://gapomochi.github.io/"
 languageCode = "en-us"
 title = "Tian Zhao"
@@ -30,37 +29,36 @@ hideCopyright = false
 rtl = false
 math = true
 
-# Social links
-[[params.social]]
+# Footer social links
+[[params.footer_social]]
 name = "GitHub"
-icon = "fa fa-github"
+icon = "fa-brands fa-github"
 weight = 1
 url = "https://github.com/Gapomochi"
 
-[[params.social]]
+[[params.footer_social]]
 name = "LinkedIn"
-icon = "fa fa-linkedin"
+icon = "fa-brands fa-linkedin"
 weight = 2
 url = "https://www.linkedin.com/in/tzhao23"
 
-
-[[params.social]]
-name = "email"
-icon = "fa fa-envelope-o"
-weight = 3
-url = "mailto:tian-zhao@uiowa.edu"
-
-[[params.social]]
+[[params.footer_social]]
 name = "Google Scholar"
 icon = "fa-brands fa-google-scholar"
-weight = 4
+weight = 3
 url = "https://scholar.google.com/citations?user=vG19mogAAAAJ&hl=en"
 
-[[params.social]]
+[[params.footer_social]]
 name = "ORCID"
 icon = "fa-brands fa-orcid"
-weight = 5
+weight = 4
 url = "https://orcid.org/0009-0006-9527-286X"
+
+[[params.footer_social]]
+name = "Email"
+icon = "fa-regular fa-envelope"
+weight = 5
+url = "mailto:gapomochi@gmail.com"
 
 # Code highlighting
 [markup.highlight]
@@ -87,6 +85,7 @@ weight = 3
 
 [[menu.main]]
 name = "Publications"
+icon = "fa fa-page"
 url = "/publication/"
 weight = 4
 
