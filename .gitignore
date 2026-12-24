@@ -1,0 +1,16 @@
+
+# macOS
+.DS_Store
+
+# Hugo generated files
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# VS Code
+.vscode/
