@@ -516,7 +516,7 @@ body.colorscheme-light .content:has(.centered .about) {
   min-height: calc(100svh - 80px);
   margin: 0;
 
-  background-image: url("/images/banner.png");
+  background-image: url("/images/banner.svg");
   background-size: 100% auto;
   background-position: center;
   background-repeat: no-repeat;
